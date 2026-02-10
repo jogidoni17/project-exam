@@ -1,3 +1,5 @@
 home page
 main version
 bug fixed
+new line added
+bug fix applied
